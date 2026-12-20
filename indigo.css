@@ -1,0 +1,48 @@
+
+/* ==================================
+   DUALSENSE CHROMA INDIGO
+   Gamepad Viewer – Edit CSS
+   ================================== */
+
+body {
+    background: transparent !important;
+    margin: 0;
+    overflow: hidden;
+}
+
+.controller.xbox {
+    position: relative;
+    isolation: isolate;
+    background: none !important;
+}
+
+/* Indigo color layer – shell only */
+.controller.xbox::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 807px;
+    height: 651px;
+
+    background: linear-gradient(
+        125deg,
+        #2448d8 0%,
+        #4059e9 35%,
+        #6650d5 65%,
+        #38247f 100%
+    );
+
+    -webkit-mask-image: url("https://i.imgur.com/fJIyBwn.png");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: top left;
+    -webkit-mask-size: 807px 651px;
+
+    mask-image: url("https://i.imgur.com/fJIyBwn.png");
+    mask-repeat: no-repeat;
+    mask-position: top left;
+    mask-size: 807px 651px;
+
+    pointer-events: none;
+    z-index: -1;
+}
